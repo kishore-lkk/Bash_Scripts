@@ -35,8 +35,10 @@ echo '[+] Performing nmap on all the active domains'
 cat $url/recon/active_domains.txt | sed -E 's#^https?://##; s/[[:space:]].*$//' | sort -u > $url/scan/nmap_host.txt
 nmap -iL $url/scan/nmap_host.txt -T4 -Pn -sS -oA $url/scan/initial_scan
 
-test 
+
+#Add Katana -> uro 
 #Add subdomain takeover - subdomainator with altex
-#Add wayback machine 
+#Add waymore -> uro -> unfurl -> httpx or dnsx -> manual analysis
+#Add Nuclei
 #Add gowitness
 
